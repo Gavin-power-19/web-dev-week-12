@@ -1,0 +1,225 @@
+/* Main stylesheet for the website */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #245db5;
+  --primary-dark: #173d7a;
+  --text: #222222;
+  --background: #f5f5f5;
+  --surface: #ffffff;
+  --border: #999999;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+}
+
+header {
+  padding: 22px 20px;
+  text-align: center;
+  color: #ffffff;
+  background: var(--primary);
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+nav a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+}
+
+main {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+  padding: 28px 0;
+}
+
+section,
+.panel,
+.content,
+.hero,
+.contact-form {
+  margin-bottom: 24px;
+  padding: 26px;
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.hero {
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.hero h2 {
+  margin-top: 0;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 22px;
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+p {
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--primary);
+}
+
+header a {
+  color: #ffffff;
+}
+
+.button,
+button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #ffffff;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover,
+.button:focus,
+button:hover,
+button:focus {
+  background: var(--primary-dark);
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 11px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: #ffffff;
+  color: var(--text);
+  font: inherit;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+a:focus,
+button:focus {
+  outline: 2px solid #111111;
+  outline-offset: 3px;
+}
+
+.form-status {
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+footer {
+  padding: 18px;
+  text-align: center;
+  background: #e5e5e5;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Tablet and mobile layout */
+@media (max-width: 600px) {
+  header {
+    padding: 18px 14px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  main {
+    width: min(100% - 24px, 1000px);
+    padding: 18px 0;
+  }
+
+  section,
+  .panel,
+  .content,
+  .hero,
+  .contact-form {
+    padding: 18px;
+  }
+
+  .hero {
+    padding: 30px 18px;
+  }
+
+  input,
+  select,
+  textarea,
+  button,
+  .button {
+    font-size: 16px;
+  }
+}
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
