@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #f4f4f4;
+    }
+    header, footer { text-align: center; padding: 16px; }
+    nav a { color: #245db5; }
+    main { max-width: 850px; margin: 0 auto; }
+    .contact-form {
+      background: #fff;
+      padding: 24px;
+      margin: 24px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    }
+    label {
+      display: block;
+      margin: 14px 0 6px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #999;
+      border-radius: 5px;
+      font: inherit;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid #245db5;
+      outline-offset: 2px;
+    }
+    button {
+      margin-top: 18px;
+      padding: 11px 20px;
+      border: 0;
+      border-radius: 5px;
+      background: #245db5;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { background: #173d7a; }
+    .form-status { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+    <p>Please complete the relevant contact form below.</p>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
+
+  <main>
+    <section class="contact-form">
+      <h2>Lucas's Contact Form</h2>
+      <form class="validated-form">
+        <label for="lucas-name">Name</label>
+        <input type="text" id="lucas-name" name="name" autocomplete="name"
+               required minlength="2" maxlength="60">
+
+        <label for="lucas-email">Email</label>
+        <input type="email" id="lucas-email" name="email" autocomplete="email" required>
+
+        <label for="lucas-phone">Phone Number</label>
+        <input type="tel" id="lucas-phone" name="phone" autocomplete="tel"
+               required pattern="[0-9+() -]{7,20}"
+               title="Enter a phone number using numbers and common phone characters.">
+
+        <label for="lucas-message">Message</label>
+        <textarea id="lucas-message" name="message" required
+                  minlength="10" maxlength="1000"></textarea>
+
+        <button type="submit">Submit</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="contact-form">
+      <h2>Sophia's Contact Form</h2>
+      <form class="validated-form">
+        <label for="sophia-name">Full Name</label>
+        <input type="text" id="sophia-name" name="fullName" autocomplete="name"
+               required minlength="2" maxlength="100">
+
+        <label for="sophia-email">Email Address</label>
+        <input type="email" id="sophia-email" name="email" autocomplete="email" required>
+
+        <label for="sophia-method">Preferred Contact Method</label>
+        <select id="sophia-method" name="contactMethod" required>
+          <option value="">Choose a contact method</option>
+          <option value="email">Email</option>
+          <option value="phone">Phone</option>
+          <option value="none">None</option>
+        </select>
+
+        <label for="sophia-message">Message</label>
+        <textarea id="sophia-message" name="message" required
+                  minlength="10" maxlength="1000"></textarea>
+
+        <button type="submit">Submit</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="contact-form">
+      <h2>John's Contact Form</h2>
+      <form class="validated-form">
+        <label for="john-first">First Name</label>
+        <input type="text" id="john-first" name="firstName" autocomplete="given-name"
+               required minlength="2" maxlength="50">
+
+        <label for="john-last">Last Name</label>
+        <input type="text" id="john-last" name="lastName" autocomplete="family-name"
+               required minlength="2" maxlength="50">
+
+        <label for="john-email">Email Address</label>
+        <input type="email" id="john-email" name="email" autocomplete="email" required>
+
+        <label for="john-reason">Reason for Inquiry</label>
+        <select id="john-reason" name="reason" required>
+          <option value="">Choose a reason</option>
+          <option value="general">General</option>
+          <option value="feedback">Feedback</option>
+          <option value="technical-support">Technical Support</option>
+        </select>
+
+        <label for="john-message">Message</label>
+        <textarea id="john-message" name="message" required
+                  minlength="10" maxlength="1000"></textarea>
+
+        <button type="submit">Submit</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="contact-form">
+      <h2>Nina's Contact Form</h2>
+      <form class="validated-form">
+        <label for="nina-name">Name</label>
+        <input type="text" id="nina-name" name="name" autocomplete="name"
+               required minlength="2" maxlength="60">
+
+        <label for="nina-email">Email Address</label>
+        <input type="email" id="nina-email" name="email" autocomplete="email" required>
+
+        <label for="nina-service">Service</label>
+        <select id="nina-service" name="service" required>
+          <option value="">Choose a service</option>
+          <option value="hair">Hair</option>
+          <option value="nails">Nails</option>
+          <option value="makeup">Makeup</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="nina-inquiry">Inquiry Type</label>
+        <select id="nina-inquiry" name="inquiryType" required>
+          <option value="">Choose an inquiry type</option>
+          <option value="booking">Booking</option>
+          <option value="product-recommendations">Product Recommendations</option>
+          <option value="general-questions">General Questions</option>
+        </select>
+
+        <label for="nina-details">Additional Details</label>
+        <textarea id="nina-details" name="details" required
+                  minlength="10" maxlength="1000"></textarea>
+
+        <button type="submit">Submit</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Contact Us</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".validated-form").forEach(function (form) {
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const status = form.querySelector(".form-status");
+        const phone = form.querySelector('input[type="tel"]');
+        status.textContent = "";
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          status.textContent = "Please correct the highlighted fields before submitting.";
+          status.style.color = "#b00020";
+          return;
+        }
+
+        // Extra JavaScript validation for Lucas's phone number.
+        if (phone) {
+          const digits = phone.value.replace(/\D/g, "");
+          if (digits.length < 7 || digits.length > 15) {
+            phone.setCustomValidity("Enter a phone number containing 7 to 15 digits.");
+            phone.reportValidity();
+            phone.setCustomValidity("");
+            status.textContent = "Please enter a valid phone number.";
+            status.style.color = "#b00020";
+            return;
+          }
+        }
+
+        status.textContent =
+          "Validation successful! This demo does not send messages yet.";
+        status.style.color = "#176b35";
+      });
+    });
+  </script>
+</body>
+</html>
